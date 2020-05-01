@@ -1,0 +1,9 @@
+
+visualisasi data mengunakan codeiniter, uikit, dan google charts 
+
+   yang dapat saya pelajari pada materi tersebut yaitu pengetahuan tentang uikit dan google chart dan pengetahuan tentangg bagaimana informasi - informasi yan dapat diolah menjadi sebuah karya atau diagram diagram yang mudah dipahami. 
+dan juga mengetahui instalan instalan uikit dan google charts
+dan sebalum masuk ke dalam proses visualisasi kita harus menyusun problem pada data tersebut sehingga mudah untuk membuat sebuah diagram, 
+  saya juga mempelajari cara mengkonversikan data json menjadi aray php yaitu jika membaca file json dalam bentuk strin dengan variable $dataStringJson. dan jika mengkonversi data string json menjadi array json mnggunakan json_decode()
+dan juga mempelajari cara memasuukan data penjualan, data sales dan function dari region, sales,produk, dan bulanan. 
+
