@@ -7,3 +7,11 @@ dan sebalum masuk ke dalam proses visualisasi kita harus menyusun problem pada d
   saya juga mempelajari cara mengkonversikan data json menjadi aray php yaitu jika membaca file json dalam bentuk strin dengan variable $dataStringJson. dan jika mengkonversi data string json menjadi array json mnggunakan json_decode()
 dan juga mempelajari cara memasuukan data penjualan, data sales dan function dari region, sales,produk, dan bulanan. 
 
+![1](https://user-images.githubusercontent.com/61131198/80771838-e279e180-8b7e-11ea-987c-c3674c981995.PNG)
+![2](https://user-images.githubusercontent.com/61131198/80771845-e9085900-8b7e-11ea-970c-6e7b3fe0641e.PNG)
+![3](https://user-images.githubusercontent.com/61131198/80771849-ead21c80-8b7e-11ea-8490-63d499aadbfb.PNG)
+![4](https://user-images.githubusercontent.com/61131198/80771857-eb6ab300-8b7e-11ea-8d51-9365348fd671.PNG)
+![5](https://user-images.githubusercontent.com/61131198/80771859-ec9be000-8b7e-11ea-881e-4b4f902b3c12.PNG)
+![6](https://user-images.githubusercontent.com/61131198/80771861-edcd0d00-8b7e-11ea-8232-ca53ad88d988.PNG)
+![7](https://user-images.githubusercontent.com/61131198/80771862-eefe3a00-8b7e-11ea-8c3d-54bd1c82b4ec.PNG)
+![8](https://user-images.githubusercontent.com/61131198/80771865-ef96d080-8b7e-11ea-8e45-380d0919165c.PNG)
